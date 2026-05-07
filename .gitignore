@@ -1,0 +1,69 @@
+# ── Dependencies ──────────────────────────────
+node_modules/
+**/node_modules/
+
+# ── Build Outputs ─────────────────────────────
+dist/
+build/
+**/dist/
+**/build/
+out/
+
+# ── Environment Variables ─────────────────────
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+.env.*.local
+
+# ── Vite ──────────────────────────────────────
+.vite/
+
+# ── Logs ──────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── OS Files ──────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editor / IDE ──────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# ── TypeScript ────────────────────────────────
+*.tsbuildinfo
+
+# ── Cache ─────────────────────────────────────
+.eslintcache
+.parcelcache
+.cache/
+*.cache
+
+# ── Testing ───────────────────────────────────
+coverage/
+.nyc_output/
+
+# ── Misc ──────────────────────────────────────
+*.local
+.temp/
+tmp/
